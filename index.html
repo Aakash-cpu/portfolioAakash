@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Aakash Sarkar - Full-Stack MERN Developer & Web Penetration Tester | Building secure, fast, and scalable web applications">
+    <meta name="keywords"
+        content="MERN Developer, React, Node.js, Full Stack Developer, Web Pentester, Cybersecurity, TryHackMe, Portfolio">
+    <meta name="author" content="Aakash Sarkar">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Aakash Sarkar | Full-Stack MERN Developer">
+    <meta property="og:description"
+        content="Building fast, accessible, and maintainable web applications with React 18 and Node.js">
+    <meta property="og:type" content="website">
+
+    <title>Aakash Sarkar | Full-Stack MERN Developer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Cursor Glow Effect -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-text">&lt;AS /&gt;</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <a href="#contact" class="nav-cta">Let's Talk</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="hero-gradient"></div>
+            <div class="hero-grid"></div>
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+        </div>
+
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    <span>Available for opportunities</span>
+                </div>
+
+                <h1 class="hero-title">
+                    <span class="title-line">Hi, I'm</span>
+                    <span class="title-name">Aakash Sarkar</span>
+                    <span class="title-role"><span class="gradient-text">MERN</span> Developer & <span
+                            class="gradient-text">Web Pentester</span></span>
+                </h1>
+
+                <p class="hero-description">
+                    I build <strong>fast, secure, and scalable</strong> web applications.
+                    From pixel-perfect UIs with React to hardened APIs with Node.js —
+                    I ship battle-tested features with security baked in.
+                </p>
+
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number" data-count="10">0</span>
+                        <span class="stat-plus">+</span>
+                        <span class="stat-label">Projects</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="3">0</span>
+                        <span class="stat-plus">+</span>
+                        <span class="stat-label">Years Exp</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="5">0</span>
+                        <span class="stat-plus">+</span>
+                        <span class="stat-label">SaaS Built</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="141">0</span>
+                        <span class="stat-plus">+</span>
+                        <span class="stat-label">THM Rooms</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">Top</span>
+                        <span class="stat-plus">4%</span>
+                        <span class="stat-label">TryHackMe</span>
+                    </div>
+                </div>
+
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View My Work</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <span>Get In Touch</span>
+                    </a>
+                </div>
+
+                <div class="hero-socials">
+                    <a href="https://github.com/Aakash-cpu" target="_blank" rel="noopener" class="social-link"
+                        aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/aakashsarkar" target="_blank" rel="noopener"
+                        class="social-link" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://tryhackme.com/p/aakashsarkar269" target="_blank" rel="noopener" class="social-link"
+                        aria-label="TryHackMe">
+                        <i class="fas fa-shield-alt"></i>
+                    </a>
+                    <a href="mailto:aakashsarkar269@gmail.com" class="social-link" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="code-window">
+                    <div class="window-header">
+                        <div class="window-dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <span class="window-title">developer.js</span>
+                    </div>
+                    <div class="window-body">
+                        <pre><code><span class="code-keyword">const</span> <span class="code-variable">hacker</span> = {
+  <span class="code-property">name</span>: <span class="code-string">"Aakash Sarkar"</span>,
+  <span class="code-property">roles</span>: [<span class="code-string">"MERN Dev"</span>, <span class="code-string">"Pentester"</span>],
+  <span class="code-property">thm</span>: { <span class="code-property">rank</span>: <span class="code-string">"Top 4%"</span>, <span class="code-property">rooms</span>: <span class="code-variable">141</span> },
+  <span class="code-property">skills</span>: [
+    <span class="code-string">"React"</span>, <span class="code-string">"Node.js"</span>, <span class="code-string">"VAPT"</span>
+  ],
+  <span class="code-method">hack</span>: () => <span class="code-string">"🔓 Pwned!"</span>
+};</code></pre>
+                    </div>
+                </div>
+
+                <div class="tech-orbit">
+                    <div class="orbit orbit-1">
+                        <div class="tech-icon" style="--delay: 0s;"><i class="fab fa-react"></i></div>
+                        <div class="tech-icon" style="--delay: 2s;"><i class="fab fa-node-js"></i></div>
+                    </div>
+                    <div class="orbit orbit-2">
+                        <div class="tech-icon" style="--delay: 1s;"><i class="fas fa-database"></i></div>
+                        <div class="tech-icon" style="--delay: 3s;"><i class="fab fa-docker"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll</span>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">About Me</span>
+                <h2 class="section-title">Turning Ideas Into <span class="gradient-text">Reality</span></h2>
+            </div>
+
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <img src="profile.jpg" alt="Aakash Sarkar" class="profile-image">
+                        <div class="image-border"></div>
+                    </div>
+                    <div class="about-badge">
+                        <i class="fas fa-medal"></i>
+                        <span>Gold Medalist</span>
+                    </div>
+                </div>
+
+                <div class="about-text">
+                    <p class="about-intro">
+                        I'm a <strong>Gold Medalist</strong> from Delhi University with a passion for building
+                        production-ready web applications. My journey spans from hardware (my M.Sc. in Electronics)
+                        to software — giving me a unique systems-level perspective on web development.
+                    </p>
+
+                    <div class="about-highlights">
+                        <div class="highlight">
+                            <div class="highlight-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <div class="highlight-content">
+                                <h4>Web Penetration Tester</h4>
+                                <p>Top 4% on TryHackMe with 141+ rooms. Passionate about VAPT and OWASP Top 10.</p>
+                            </div>
+                        </div>
+
+
+                        <div class="highlight">
+                            <div class="highlight-icon">
+                                <i class="fas fa-rocket"></i>
+                            </div>
+                            <div class="highlight-content">
+                                <h4>Production Focus</h4>
+                                <p>I build with performance, security, and scalability in mind from day one.</p>
+                            </div>
+                        </div>
+
+                        <div class="highlight">
+                            <div class="highlight-icon">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <div class="highlight-content">
+                                <h4>Database Migration Expert</h4>
+                                <p>Currently at IIT Madras Pravartak, leading Oracle-to-PostgreSQL migrations.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-cta">
+                        <a href="resume.pdf" class="btn btn-primary" download>
+                            <i class="fas fa-download"></i>
+                            <span>Download Resume</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Tech Stack</span>
+                <h2 class="section-title">Skills & <span class="gradient-text">Technologies</span></h2>
+            </div>
+
+            <div class="skills-grid">
+                <!-- Frontend -->
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-palette"></i>
+                        <h3>Frontend</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag"><i class="fab fa-react"></i> React 18</span>
+                        <span class="skill-tag"><i class="fab fa-js-square"></i> JavaScript</span>
+                        <span class="skill-tag"><i class="fab fa-js-square"></i> TypeScript</span>
+                        <span class="skill-tag">Redux Toolkit</span>
+                        <span class="skill-tag">React Router</span>
+                        <span class="skill-tag">Zustand</span>
+                        <span class="skill-tag">Vite</span>
+                        <span class="skill-tag">TailwindCSS</span>
+                    </div>
+                </div>
+
+                <!-- Backend -->
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-server"></i>
+                        <h3>Backend</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag"><i class="fab fa-node-js"></i> Node.js</span>
+                        <span class="skill-tag">Express.js</span>
+                        <span class="skill-tag">REST APIs</span>
+                        <span class="skill-tag">Socket.IO</span>
+                        <span class="skill-tag">JWT / RBAC</span>
+                        <span class="skill-tag">Multer</span>
+                        <span class="skill-tag">Joi / Zod</span>
+                    </div>
+                </div>
+
+                <!-- Database -->
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-database"></i>
+                        <h3>Database</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">MongoDB</span>
+                        <span class="skill-tag">PostgreSQL</span>
+                        <span class="skill-tag">Oracle</span>
+                        <span class="skill-tag">Mongoose</span>
+                        <span class="skill-tag">PostGIS</span>
+                        <span class="skill-tag">Ora2Pg</span>
+                    </div>
+                </div>
+
+                <!-- DevOps -->
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-cloud"></i>
+                        <h3>DevOps</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag"><i class="fab fa-docker"></i> Docker</span>
+                        <span class="skill-tag"><i class="fab fa-github"></i> GitHub Actions</span>
+                        <span class="skill-tag">Vercel</span>
+                        <span class="skill-tag">Render</span>
+                        <span class="skill-tag">CI/CD</span>
+                    </div>
+                </div>
+
+                <!-- Integrations -->
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-plug"></i>
+                        <h3>Integrations</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">OpenAI API</span>
+                        <span class="skill-tag"><i class="fab fa-stripe"></i> Stripe</span>
+                        <span class="skill-tag">PDFKit</span>
+                        <span class="skill-tag">OAuth</span>
+                    </div>
+                </div>
+
+                <!-- Security -->
+                <div class="skill-category security-category">
+                    <div class="category-header">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Security</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">VAPT</span>
+                        <span class="skill-tag">Burp Suite</span>
+                        <span class="skill-tag">OWASP Top 10</span>
+                        <span class="skill-tag">TryHackMe</span>
+                        <span class="skill-tag">Nmap</span>
+                        <span class="skill-tag">Web App Security</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Portfolio</span>
+                <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+                <p class="section-description">A selection of my recent work showcasing full-stack development, AI
+                    integration, and SaaS architecture.</p>
+            </div>
+
+            <div class="projects-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="saas">SaaS</button>
+                <button class="filter-btn" data-filter="ai">AI/ML</button>
+                <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Kanbas LMS -->
+                <article class="project-card" data-category="saas fullstack">
+                    <div class="project-image">
+                        <img src="images/lms.png" alt="Kanbas LMS" class="project-img">
+                        <div class="project-overlay">
+                            <a href="https://github.com/Aakash-cpu/kanbas" target="_blank" rel="noopener"
+                                class="project-link">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">MERN</span>
+                            <span class="tag">JWT</span>
+                            <span class="tag">RBAC</span>
+                        </div>
+                        <h3 class="project-title">Kanbas LMS</h3>
+                        <p class="project-description">
+                            Canvas-style Learning Management System with courses, modules, assignments,
+                            and role-based access for Admin/Instructor/Student.
+                        </p>
+                        <ul class="project-features">
+                            <li><i class="fas fa-check"></i> JWT access/refresh tokens</li>
+                            <li><i class="fas fa-check"></i> Server-side pagination & aggregation</li>
+                            <li><i class="fas fa-check"></i> WYSIWYG rich-text editor</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- ATS Resume Checker -->
+                <article class="project-card featured" data-category="ai fullstack">
+                    <div class="project-badge">Featured</div>
+                    <div class="project-image">
+                        <img src="images/ai-resume.png" alt="AI Resume Checker" class="project-img">
+                        <div class="project-overlay">
+                            <a href="https://github.com/Aakash-cpu/mern-ats-checker" target="_blank" rel="noopener"
+                                class="project-link">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">OpenAI</span>
+                            <span class="tag">MERN</span>
+                            <span class="tag">PDF</span>
+                        </div>
+                        <h3 class="project-title">AI Resume / ATS Checker</h3>
+                        <p class="project-description">
+                            Analyzes resumes against job descriptions using AI. Returns ATS score,
+                            missing keywords, and downloadable PDF report.
+                        </p>
+                        <ul class="project-features">
+                            <li><i class="fas fa-check"></i> OpenAI embeddings + GPT</li>
+                            <li><i class="fas fa-check"></i> 70% keyword + 30% semantic scoring</li>
+                            <li><i class="fas fa-check"></i> PDF/DOCX parsing</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Nexus SaaS Dashboard -->
+                <article class="project-card" data-category="saas fullstack">
+                    <div class="project-image">
+                        <img src="images/saas-dashboard.png" alt="Nexus SaaS Dashboard" class="project-img">
+                        <div class="project-overlay">
+                            <a href="https://nexus-saas-dashboard.vercel.app" target="_blank" rel="noopener"
+                                class="project-link">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Stripe</span>
+                            <span class="tag">MongoDB</span>
+                        </div>
+                        <h3 class="project-title">Nexus SaaS Dashboard</h3>
+                        <p class="project-description">
+                            Production-deployed SaaS dashboard with authentication and Stripe
+                            payment integration.
+                        </p>
+                        <ul class="project-features">
+                            <li><i class="fas fa-check"></i> Vercel + Render deployment</li>
+                            <li><i class="fas fa-check"></i> Secure auth handling</li>
+                            <li><i class="fas fa-check"></i> Payment dashboard</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Kanban SaaS -->
+                <article class="project-card" data-category="saas fullstack">
+                    <div class="project-image">
+                        <img src="images/kanban.png" alt="Kanban SaaS" class="project-img">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">TypeScript</span>
+                            <span class="tag">Socket.IO</span>
+                            <span class="tag">Docker</span>
+                        </div>
+                        <h3 class="project-title">Kanban SaaS</h3>
+                        <p class="project-description">
+                            Real-time collaborative Kanban board with drag-and-drop, live updates,
+                            and Docker Compose setup.
+                        </p>
+                        <ul class="project-features">
+                            <li><i class="fas fa-check"></i> WebSocket realtime sync</li>
+                            <li><i class="fas fa-check"></i> Drag-and-drop reorder</li>
+                            <li><i class="fas fa-check"></i> Docker + CI pipeline</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Headless Shop -->
+                <article class="project-card" data-category="fullstack">
+                    <div class="project-image">
+                        <img src="images/ecommerce.png" alt="Headless Shop" class="project-img">
+                        <div class="project-overlay">
+                            <a href="https://github.com/Aakash-cpu/headless-react-storefront" target="_blank"
+                                rel="noopener" class="project-link">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Zustand</span>
+                            <span class="tag">REST</span>
+                        </div>
+                        <h3 class="project-title">Headless Shop</h3>
+                        <p class="project-description">
+                            Minimal headless e-commerce storefront with product grid, cart,
+                            checkout, and dark mode support.
+                        </p>
+                        <ul class="project-features">
+                            <li><i class="fas fa-check"></i> Server-side pagination</li>
+                            <li><i class="fas fa-check"></i> Zustand state management</li>
+                            <li><i class="fas fa-check"></i> Responsive dark UI</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Database Viewers -->
+                <article class="project-card" data-category="fullstack">
+                    <div class="project-image">
+                        <img src="images/database.png" alt="Unified Database Viewer" class="project-img">
+                        <div class="project-overlay">
+                            <span class="project-link private">
+                                <i class="fas fa-lock"></i>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">PostgreSQL</span>
+                            <span class="tag">Oracle</span>
+                            <span class="tag">Ora2Pg</span>
+                        </div>
+                        <h3 class="project-title">Unified Database Viewer</h3>
+                        <p class="project-description">
+                            Enterprise-grade web app for browsing PostgreSQL & Oracle databases
+                            with side-by-side migration validation.
+                        </p>
+                        <ul class="project-features">
+                            <li><i class="fas fa-check"></i> IIT Madras Pravartak</li>
+                            <li><i class="fas fa-check"></i> Schema analysis & mapping</li>
+                            <li><i class="fas fa-check"></i> Migration benchmarking</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience" id="experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Career</span>
+                <h2 class="section-title">Work <span class="gradient-text">Experience</span></h2>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Intern — Database Migration & Web Development</h3>
+                            <span class="timeline-company">IIT Madras Pravartak</span>
+                        </div>
+                        <span class="timeline-date">Jan 2025 — Present</span>
+                        <ul class="timeline-details">
+                            <li>Leading Oracle-to-PostgreSQL migration using Ora2Pg</li>
+                            <li>Built PostgreSQL, Oracle, and Unified Database Viewer web apps</li>
+                            <li>Contributed to Citus-based sharding for distributed workloads</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Independent Full-Stack Developer</h3>
+                            <span class="timeline-company">Remote</span>
+                        </div>
+                        <span class="timeline-date">2024 — Present</span>
+                        <ul class="timeline-details">
+                            <li>Delivered MERN products (LMS, ATS Checker) from requirements to deployment</li>
+                            <li>Hardened APIs with JWT/RBAC, rate limiting, structured logging</li>
+                            <li>Maintained <200ms median response with server-side pagination</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Data Analyst (GST)</h3>
+                            <span class="timeline-company">Central Goods & Services Tax Commissionerate</span>
+                        </div>
+                        <span class="timeline-date">Jan 2024 — Dec 2024</span>
+                        <ul class="timeline-details">
+                            <li>Analyzed GST datasets; prepared MIS reports with Excel & Python</li>
+                            <li>Automated mismatch checks reducing manual verification</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Project Associate</h3>
+                            <span class="timeline-company">IIT Hyderabad / MeitY</span>
+                        </div>
+                        <span class="timeline-date">Mar 2023 — Feb 2024</span>
+                        <ul class="timeline-details">
+                            <li>Supported 5G+/6G research, simulation, and documentation</li>
+                            <li>Enhanced IoT component integration and testing</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Junior SMO Lead</h3>
+                            <span class="timeline-company">TECHANALOGY, Gurugram</span>
+                        </div>
+                        <span class="timeline-date">Apr 2022 — Sep 2022</span>
+                        <ul class="timeline-details">
+                            <li>Led analytics-driven social media campaigns</li>
+                            <li>Improved sales efficiency and conversion through data insights</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Cyber Security Intern</h3>
+                            <span class="timeline-company">Gurugram Police (GPCSSI 2021)</span>
+                        </div>
+                        <span class="timeline-date">Jun 2021 — Jul 2021</span>
+                        <ul class="timeline-details">
+                            <li>Completed intensive cybersecurity summer internship program</li>
+                            <li>Assisted in vulnerability assessments and security analysis</li>
+                            <li>Documented cybercrime investigation procedures and remediation guidelines</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title">Let's Build <span class="gradient-text">Together</span></h2>
+                <p class="section-description">
+                    Have a project in mind or looking for a MERN developer?
+                    I'm always open to discussing new opportunities.
+                </p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="info-content">
+                            <span class="info-label">Email</span>
+                            <a href="mailto:aakashsarkar269@gmail.com">aakashsarkar269@gmail.com</a>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="info-content">
+                            <span class="info-label">Phone</span>
+                            <a href="tel:+917879542724">+91 7879542724</a>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-content">
+                            <span class="info-label">Location</span>
+                            <span>New Delhi, India</span>
+                        </div>
+                    </div>
+
+                    <div class="contact-socials">
+                        <a href="https://github.com/Aakash-cpu" target="_blank" rel="noopener" class="social-btn">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/aakashsarkar" target="_blank" rel="noopener"
+                            class="social-btn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="mailto:aakashsarkar269@gmail.com" class="social-btn">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+                    <!-- Web3Forms Access Key -->
+                    <input type="hidden" name="access_key" value="7417ba2d-f7b6-4be8-a22d-aafef072ff5a">
+                    <input type="hidden" name="subject" value="New Contact from Portfolio">
+                    <input type="hidden" name="from_name" value="Portfolio Contact Form">
+                    <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Your name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="your@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject_field">Subject</label>
+                        <input type="text" id="subject_field" name="subject_field" required
+                            placeholder="Project discussion">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required
+                            placeholder="Tell me about your project..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <span>Send Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span>&lt;AS /&gt;</span>
+                    <p>Building digital experiences that matter.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Aakash Sarkar. All rights reserved.</p>
+                <p class="footer-tagline">Crafted with <i class="fas fa-heart"></i> and <i class="fab fa-react"></i></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
